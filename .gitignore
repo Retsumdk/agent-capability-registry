@@ -5,3 +5,7 @@ dist/
 coverage/
 test-data/
 .DS_Store
+
+# Local registry state (runtime-generated, never commit)
+data/
+registry.json

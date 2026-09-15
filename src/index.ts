@@ -24,7 +24,7 @@ program
   .requiredOption("-v, --version <semver>", "Capability version")
   .requiredOption("-d, --desc <description>", "Capability description")
   .option("-t, --type <type>", "Capability type (tool, service, agent, protocol)", "tool")
-  .option("-a, --author <author>", "Author name", "The BookMaster")
+  .option("-a, --author <author>", "Author name", "Retsumdk")
   .option("-l, --license <license>", "License", "MIT")
   .option("-g, --tags <tags>", "Comma-separated tags", "")
   .action(async (options) => {
